@@ -77,6 +77,9 @@ const B2B_APP_SERVICE_USER_ACCESS_AVAILABLE_SCHEMAS = {
         // Contact domain
         Contact: {},
 
+        // Parking domain
+        Vehicle: {},
+
         // Marketplace domain
         Invoice: {},
 

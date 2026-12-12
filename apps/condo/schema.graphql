@@ -80116,6 +80116,8 @@ type B2BAppAccessRightSetHistoryRecord {
   canManageBillingRecipients: Boolean
   canReadContacts: Boolean
   canManageContacts: Boolean
+  canReadVehicles: Boolean
+  canManageVehicles: Boolean
   canReadInvoices: Boolean
   canManageInvoices: Boolean
   canReadMeters: Boolean
@@ -80254,6 +80256,10 @@ input B2BAppAccessRightSetHistoryRecordWhereInput {
   canReadContacts_not: Boolean
   canManageContacts: Boolean
   canManageContacts_not: Boolean
+  canReadVehicles: Boolean
+  canReadVehicles_not: Boolean
+  canManageVehicles: Boolean
+  canManageVehicles_not: Boolean
   canReadInvoices: Boolean
   canReadInvoices_not: Boolean
   canManageInvoices: Boolean
@@ -80501,6 +80507,10 @@ enum SortB2BAppAccessRightSetHistoryRecordsBy {
   canReadContacts_DESC
   canManageContacts_ASC
   canManageContacts_DESC
+  canReadVehicles_ASC
+  canReadVehicles_DESC
+  canManageVehicles_ASC
+  canManageVehicles_DESC
   canReadInvoices_ASC
   canReadInvoices_DESC
   canManageInvoices_ASC
@@ -80635,6 +80645,8 @@ input B2BAppAccessRightSetHistoryRecordUpdateInput {
   canManageBillingRecipients: Boolean
   canReadContacts: Boolean
   canManageContacts: Boolean
+  canReadVehicles: Boolean
+  canManageVehicles: Boolean
   canReadInvoices: Boolean
   canManageInvoices: Boolean
   canReadMeters: Boolean
@@ -80722,6 +80734,8 @@ input B2BAppAccessRightSetHistoryRecordCreateInput {
   canManageBillingRecipients: Boolean
   canReadContacts: Boolean
   canManageContacts: Boolean
+  canReadVehicles: Boolean
+  canManageVehicles: Boolean
   canReadInvoices: Boolean
   canManageInvoices: Boolean
   canReadMeters: Boolean
@@ -80850,6 +80864,8 @@ type B2BAppAccessRightSet {
   canManageBillingRecipients: Boolean
   canReadContacts: Boolean
   canManageContacts: Boolean
+  canReadVehicles: Boolean
+  canManageVehicles: Boolean
   canReadInvoices: Boolean
   canManageInvoices: Boolean
   canReadMeters: Boolean
@@ -80999,6 +81015,10 @@ input B2BAppAccessRightSetWhereInput {
   canReadContacts_not: Boolean
   canManageContacts: Boolean
   canManageContacts_not: Boolean
+  canReadVehicles: Boolean
+  canReadVehicles_not: Boolean
+  canManageVehicles: Boolean
+  canManageVehicles_not: Boolean
   canReadInvoices: Boolean
   canReadInvoices_not: Boolean
   canManageInvoices: Boolean
@@ -81228,6 +81248,10 @@ enum SortB2BAppAccessRightSetsBy {
   canReadContacts_DESC
   canManageContacts_ASC
   canManageContacts_DESC
+  canReadVehicles_ASC
+  canReadVehicles_DESC
+  canManageVehicles_ASC
+  canManageVehicles_DESC
   canReadInvoices_ASC
   canReadInvoices_DESC
   canManageInvoices_ASC
@@ -81362,6 +81386,8 @@ input B2BAppAccessRightSetUpdateInput {
   canManageBillingRecipients: Boolean
   canReadContacts: Boolean
   canManageContacts: Boolean
+  canReadVehicles: Boolean
+  canManageVehicles: Boolean
   canReadInvoices: Boolean
   canManageInvoices: Boolean
   canReadMeters: Boolean
@@ -81446,6 +81472,8 @@ input B2BAppAccessRightSetCreateInput {
   canManageBillingRecipients: Boolean
   canReadContacts: Boolean
   canManageContacts: Boolean
+  canReadVehicles: Boolean
+  canManageVehicles: Boolean
   canReadInvoices: Boolean
   canManageInvoices: Boolean
   canReadMeters: Boolean
@@ -91316,6 +91344,645 @@ input DocumentsCreateInput {
   data: DocumentCreateInput
 }
 
+enum VehicleHistoryRecordHistoryActionType {
+  c
+  u
+  d
+}
+
+""" A keystone list """
+type VehicleHistoryRecord {
+  """
+  This virtual field will be resolved in one of the following ways (in this order):
+   1. Execution of 'labelResolver' set on the VehicleHistoryRecord List config, or
+   2. As an alias to the field set on 'labelField' in the VehicleHistoryRecord List config, or
+   3. As an alias to a 'name' field on the VehicleHistoryRecord List (if one exists), or
+   4. As an alias to the 'id' field on the VehicleHistoryRecord List.
+  """
+  _label_: String
+  organization: String
+  property: String
+  unitName: String
+  unitType: String
+  contact: String
+  plateNumber: String
+  brand: String
+  note: String
+  validUntil: String
+  id: ID!
+  v: Int
+  createdAt: String
+  updatedAt: String
+  createdBy: String
+  updatedBy: String
+  deletedAt: String
+  newId: JSON
+  dv: Int
+  sender: JSON
+  history_date: String
+  history_action: VehicleHistoryRecordHistoryActionType
+  history_id: String
+}
+
+input VehicleHistoryRecordWhereInput {
+  AND: [VehicleHistoryRecordWhereInput]
+  OR: [VehicleHistoryRecordWhereInput]
+  organization: String
+  organization_not: String
+  organization_in: [String]
+  organization_not_in: [String]
+  property: String
+  property_not: String
+  property_in: [String]
+  property_not_in: [String]
+  unitName: String
+  unitName_not: String
+  unitName_contains: String
+  unitName_not_contains: String
+  unitName_starts_with: String
+  unitName_not_starts_with: String
+  unitName_ends_with: String
+  unitName_not_ends_with: String
+  unitName_i: String
+  unitName_not_i: String
+  unitName_contains_i: String
+  unitName_not_contains_i: String
+  unitName_starts_with_i: String
+  unitName_not_starts_with_i: String
+  unitName_ends_with_i: String
+  unitName_not_ends_with_i: String
+  unitName_in: [String]
+  unitName_not_in: [String]
+  unitType: String
+  unitType_not: String
+  unitType_contains: String
+  unitType_not_contains: String
+  unitType_starts_with: String
+  unitType_not_starts_with: String
+  unitType_ends_with: String
+  unitType_not_ends_with: String
+  unitType_i: String
+  unitType_not_i: String
+  unitType_contains_i: String
+  unitType_not_contains_i: String
+  unitType_starts_with_i: String
+  unitType_not_starts_with_i: String
+  unitType_ends_with_i: String
+  unitType_not_ends_with_i: String
+  unitType_in: [String]
+  unitType_not_in: [String]
+  contact: String
+  contact_not: String
+  contact_in: [String]
+  contact_not_in: [String]
+  plateNumber: String
+  plateNumber_not: String
+  plateNumber_contains: String
+  plateNumber_not_contains: String
+  plateNumber_starts_with: String
+  plateNumber_not_starts_with: String
+  plateNumber_ends_with: String
+  plateNumber_not_ends_with: String
+  plateNumber_i: String
+  plateNumber_not_i: String
+  plateNumber_contains_i: String
+  plateNumber_not_contains_i: String
+  plateNumber_starts_with_i: String
+  plateNumber_not_starts_with_i: String
+  plateNumber_ends_with_i: String
+  plateNumber_not_ends_with_i: String
+  plateNumber_in: [String]
+  plateNumber_not_in: [String]
+  brand: String
+  brand_not: String
+  brand_contains: String
+  brand_not_contains: String
+  brand_starts_with: String
+  brand_not_starts_with: String
+  brand_ends_with: String
+  brand_not_ends_with: String
+  brand_i: String
+  brand_not_i: String
+  brand_contains_i: String
+  brand_not_contains_i: String
+  brand_starts_with_i: String
+  brand_not_starts_with_i: String
+  brand_ends_with_i: String
+  brand_not_ends_with_i: String
+  brand_in: [String]
+  brand_not_in: [String]
+  note: String
+  note_not: String
+  note_contains: String
+  note_not_contains: String
+  note_starts_with: String
+  note_not_starts_with: String
+  note_ends_with: String
+  note_not_ends_with: String
+  note_i: String
+  note_not_i: String
+  note_contains_i: String
+  note_not_contains_i: String
+  note_starts_with_i: String
+  note_not_starts_with_i: String
+  note_ends_with_i: String
+  note_not_ends_with_i: String
+  note_in: [String]
+  note_not_in: [String]
+  validUntil: String
+  validUntil_not: String
+  validUntil_lt: String
+  validUntil_lte: String
+  validUntil_gt: String
+  validUntil_gte: String
+  validUntil_in: [String]
+  validUntil_not_in: [String]
+  id: ID
+  id_not: ID
+  id_in: [ID]
+  id_not_in: [ID]
+  v: Int
+  v_not: Int
+  v_lt: Int
+  v_lte: Int
+  v_gt: Int
+  v_gte: Int
+  v_in: [Int]
+  v_not_in: [Int]
+  createdAt: String
+  createdAt_not: String
+  createdAt_lt: String
+  createdAt_lte: String
+  createdAt_gt: String
+  createdAt_gte: String
+  createdAt_in: [String]
+  createdAt_not_in: [String]
+  updatedAt: String
+  updatedAt_not: String
+  updatedAt_lt: String
+  updatedAt_lte: String
+  updatedAt_gt: String
+  updatedAt_gte: String
+  updatedAt_in: [String]
+  updatedAt_not_in: [String]
+  createdBy: String
+  createdBy_not: String
+  createdBy_in: [String]
+  createdBy_not_in: [String]
+  updatedBy: String
+  updatedBy_not: String
+  updatedBy_in: [String]
+  updatedBy_not_in: [String]
+  deletedAt: String
+  deletedAt_not: String
+  deletedAt_lt: String
+  deletedAt_lte: String
+  deletedAt_gt: String
+  deletedAt_gte: String
+  deletedAt_in: [String]
+  deletedAt_not_in: [String]
+  newId: JSON
+  newId_not: JSON
+  newId_in: [JSON]
+  newId_not_in: [JSON]
+  dv: Int
+  dv_not: Int
+  dv_lt: Int
+  dv_lte: Int
+  dv_gt: Int
+  dv_gte: Int
+  dv_in: [Int]
+  dv_not_in: [Int]
+  sender: JSON
+  sender_not: JSON
+  sender_in: [JSON]
+  sender_not_in: [JSON]
+  history_date: String
+  history_date_not: String
+  history_date_lt: String
+  history_date_lte: String
+  history_date_gt: String
+  history_date_gte: String
+  history_date_in: [String]
+  history_date_not_in: [String]
+  history_action: VehicleHistoryRecordHistoryActionType
+  history_action_not: VehicleHistoryRecordHistoryActionType
+  history_action_in: [VehicleHistoryRecordHistoryActionType]
+  history_action_not_in: [VehicleHistoryRecordHistoryActionType]
+  history_id: String
+  history_id_not: String
+  history_id_in: [String]
+  history_id_not_in: [String]
+}
+
+input VehicleHistoryRecordWhereUniqueInput {
+  id: ID!
+}
+
+enum SortVehicleHistoryRecordsBy {
+  unitName_ASC
+  unitName_DESC
+  unitType_ASC
+  unitType_DESC
+  plateNumber_ASC
+  plateNumber_DESC
+  brand_ASC
+  brand_DESC
+  note_ASC
+  note_DESC
+  validUntil_ASC
+  validUntil_DESC
+  id_ASC
+  id_DESC
+  v_ASC
+  v_DESC
+  createdAt_ASC
+  createdAt_DESC
+  updatedAt_ASC
+  updatedAt_DESC
+  deletedAt_ASC
+  deletedAt_DESC
+  dv_ASC
+  dv_DESC
+  history_date_ASC
+  history_date_DESC
+  history_action_ASC
+  history_action_DESC
+}
+
+input VehicleHistoryRecordUpdateInput {
+  organization: String
+  property: String
+  unitName: String
+  unitType: String
+  contact: String
+  plateNumber: String
+  brand: String
+  note: String
+  validUntil: String
+  v: Int
+  createdAt: String
+  updatedAt: String
+  createdBy: String
+  updatedBy: String
+  deletedAt: String
+  newId: JSON
+  dv: Int
+  sender: JSON
+  history_date: String
+  history_action: VehicleHistoryRecordHistoryActionType
+  history_id: String
+}
+
+input VehicleHistoryRecordsUpdateInput {
+  id: ID!
+  data: VehicleHistoryRecordUpdateInput
+}
+
+input VehicleHistoryRecordCreateInput {
+  organization: String
+  property: String
+  unitName: String
+  unitType: String
+  contact: String
+  plateNumber: String
+  brand: String
+  note: String
+  validUntil: String
+  v: Int
+  createdAt: String
+  updatedAt: String
+  createdBy: String
+  updatedBy: String
+  deletedAt: String
+  newId: JSON
+  dv: Int
+  sender: JSON
+  history_date: String
+  history_action: VehicleHistoryRecordHistoryActionType
+  history_id: String
+}
+
+input VehicleHistoryRecordsCreateInput {
+  data: VehicleHistoryRecordCreateInput
+}
+
+enum VehicleUnitTypeType {
+  parking
+  flat
+  apartment
+  commercial
+  warehouse
+}
+
+""" Vehicle of a resident, registered for a unit (apartment) of a property. Active vehicles are allowed to enter the property parking for free. Parking systems (for example Hutuch Parking) receive changes of this list via webhooks and open the barrier for these plates 
+"""
+type Vehicle {
+  """
+  This virtual field will be resolved in one of the following ways (in this order):
+   1. Execution of 'labelResolver' set on the Vehicle List config, or
+   2. As an alias to the field set on 'labelField' in the Vehicle List config, or
+   3. As an alias to a 'name' field on the Vehicle List (if one exists), or
+   4. As an alias to the 'id' field on the Vehicle List.
+  """
+  _label_: String
+
+  """ Ref to the organization. The object will be deleted if the organization ceases to exist 
+  """
+  organization: Organization
+
+  """ Property, whose parking this vehicle is allowed to use """
+  property: Property
+
+  """ Unit (apartment) number, which owns this vehicle """
+  unitName: String
+
+  """ Type of unit, such as parking lot or flat. Default value: "flat" """
+  unitType: VehicleUnitTypeType
+
+  """ Resident contact, who owns this vehicle. When the contact is deleted (resident moved out), the vehicle is deleted too 
+  """
+  contact: Contact
+
+  """ Normalized license plate number: upper case, without spaces and dashes. For example "1234УБА" 
+  """
+  plateNumber: String
+
+  """ Brand and model of the vehicle, for example "Toyota Prius" """
+  brand: String
+
+  """ Any comment of the property manager """
+  note: String
+
+  """ Until this moment the vehicle can enter the parking. Empty means without limit 
+  """
+  validUntil: String
+  id: ID!
+  v: Int
+  createdAt: String
+  updatedAt: String
+
+  """ Identifies a user, which has created this record. It is a technical connection, that can represent real users, as well as automated systems (bots, scripts). This field should not participate in business logic. 
+  """
+  createdBy: User
+
+  """ Identifies a user, which has updated this record. It is a technical connection, that can represent real users, as well as automated systems (bots, scripts). This field should not participate in business logic. 
+  """
+  updatedBy: User
+  deletedAt: String
+  newId: String
+
+  """ Data structure Version """
+  dv: Int
+
+  """ Client-side device identification used for the anti-fraud detection. Example `{ "dv":1, "fingerprint":"VaxSw2aXZa"}`. Where the `fingerprint` should be the same for the same devices and it's not linked to the user ID. It's the device ID like browser / mobile application / remote system 
+  """
+  sender: SenderField
+}
+
+input VehicleWhereInput {
+  AND: [VehicleWhereInput]
+  OR: [VehicleWhereInput]
+  organization: OrganizationWhereInput
+  organization_is_null: Boolean
+  property: PropertyWhereInput
+  property_is_null: Boolean
+  unitName: String
+  unitName_not: String
+  unitName_contains: String
+  unitName_not_contains: String
+  unitName_starts_with: String
+  unitName_not_starts_with: String
+  unitName_ends_with: String
+  unitName_not_ends_with: String
+  unitName_i: String
+  unitName_not_i: String
+  unitName_contains_i: String
+  unitName_not_contains_i: String
+  unitName_starts_with_i: String
+  unitName_not_starts_with_i: String
+  unitName_ends_with_i: String
+  unitName_not_ends_with_i: String
+  unitName_in: [String]
+  unitName_not_in: [String]
+  unitType: VehicleUnitTypeType
+  unitType_not: VehicleUnitTypeType
+  unitType_in: [VehicleUnitTypeType]
+  unitType_not_in: [VehicleUnitTypeType]
+  contact: ContactWhereInput
+  contact_is_null: Boolean
+  plateNumber: String
+  plateNumber_not: String
+  plateNumber_contains: String
+  plateNumber_not_contains: String
+  plateNumber_starts_with: String
+  plateNumber_not_starts_with: String
+  plateNumber_ends_with: String
+  plateNumber_not_ends_with: String
+  plateNumber_i: String
+  plateNumber_not_i: String
+  plateNumber_contains_i: String
+  plateNumber_not_contains_i: String
+  plateNumber_starts_with_i: String
+  plateNumber_not_starts_with_i: String
+  plateNumber_ends_with_i: String
+  plateNumber_not_ends_with_i: String
+  plateNumber_in: [String]
+  plateNumber_not_in: [String]
+  brand: String
+  brand_not: String
+  brand_contains: String
+  brand_not_contains: String
+  brand_starts_with: String
+  brand_not_starts_with: String
+  brand_ends_with: String
+  brand_not_ends_with: String
+  brand_i: String
+  brand_not_i: String
+  brand_contains_i: String
+  brand_not_contains_i: String
+  brand_starts_with_i: String
+  brand_not_starts_with_i: String
+  brand_ends_with_i: String
+  brand_not_ends_with_i: String
+  brand_in: [String]
+  brand_not_in: [String]
+  note: String
+  note_not: String
+  note_contains: String
+  note_not_contains: String
+  note_starts_with: String
+  note_not_starts_with: String
+  note_ends_with: String
+  note_not_ends_with: String
+  note_i: String
+  note_not_i: String
+  note_contains_i: String
+  note_not_contains_i: String
+  note_starts_with_i: String
+  note_not_starts_with_i: String
+  note_ends_with_i: String
+  note_not_ends_with_i: String
+  note_in: [String]
+  note_not_in: [String]
+  validUntil: String
+  validUntil_not: String
+  validUntil_lt: String
+  validUntil_lte: String
+  validUntil_gt: String
+  validUntil_gte: String
+  validUntil_in: [String]
+  validUntil_not_in: [String]
+  id: ID
+  id_not: ID
+  id_in: [ID]
+  id_not_in: [ID]
+  v: Int
+  v_not: Int
+  v_lt: Int
+  v_lte: Int
+  v_gt: Int
+  v_gte: Int
+  v_in: [Int]
+  v_not_in: [Int]
+  createdAt: String
+  createdAt_not: String
+  createdAt_lt: String
+  createdAt_lte: String
+  createdAt_gt: String
+  createdAt_gte: String
+  createdAt_in: [String]
+  createdAt_not_in: [String]
+  updatedAt: String
+  updatedAt_not: String
+  updatedAt_lt: String
+  updatedAt_lte: String
+  updatedAt_gt: String
+  updatedAt_gte: String
+  updatedAt_in: [String]
+  updatedAt_not_in: [String]
+  createdBy: UserWhereInput
+  createdBy_is_null: Boolean
+  updatedBy: UserWhereInput
+  updatedBy_is_null: Boolean
+  deletedAt: String
+  deletedAt_not: String
+  deletedAt_lt: String
+  deletedAt_lte: String
+  deletedAt_gt: String
+  deletedAt_gte: String
+  deletedAt_in: [String]
+  deletedAt_not_in: [String]
+  newId: String
+  newId_not: String
+  newId_in: [String]
+  newId_not_in: [String]
+  dv: Int
+  dv_not: Int
+  dv_lt: Int
+  dv_lte: Int
+  dv_gt: Int
+  dv_gte: Int
+  dv_in: [Int]
+  dv_not_in: [Int]
+  sender: SenderFieldInput
+  sender_not: SenderFieldInput
+  sender_in: [SenderFieldInput]
+  sender_not_in: [SenderFieldInput]
+}
+
+input VehicleWhereUniqueInput {
+  id: ID!
+}
+
+enum SortVehiclesBy {
+  organization_ASC
+  organization_DESC
+  property_ASC
+  property_DESC
+  unitName_ASC
+  unitName_DESC
+  unitType_ASC
+  unitType_DESC
+  contact_ASC
+  contact_DESC
+  plateNumber_ASC
+  plateNumber_DESC
+  brand_ASC
+  brand_DESC
+  note_ASC
+  note_DESC
+  validUntil_ASC
+  validUntil_DESC
+  id_ASC
+  id_DESC
+  v_ASC
+  v_DESC
+  createdAt_ASC
+  createdAt_DESC
+  updatedAt_ASC
+  updatedAt_DESC
+  createdBy_ASC
+  createdBy_DESC
+  updatedBy_ASC
+  updatedBy_DESC
+  deletedAt_ASC
+  deletedAt_DESC
+  dv_ASC
+  dv_DESC
+}
+
+input VehicleUpdateInput {
+  organization: OrganizationRelateToOneInput
+  property: PropertyRelateToOneInput
+  unitName: String
+  unitType: VehicleUnitTypeType
+  contact: ContactRelateToOneInput
+  plateNumber: String
+  brand: String
+  note: String
+  validUntil: String
+  v: Int
+  createdAt: String
+  updatedAt: String
+  createdBy: UserRelateToOneInput
+  updatedBy: UserRelateToOneInput
+  deletedAt: String
+  newId: String
+  dv: Int
+  sender: SenderFieldInput
+}
+
+input VehiclesUpdateInput {
+  id: ID!
+  data: VehicleUpdateInput
+}
+
+input VehicleCreateInput {
+  organization: OrganizationRelateToOneInput
+  property: PropertyRelateToOneInput
+  unitName: String
+  unitType: VehicleUnitTypeType
+  contact: ContactRelateToOneInput
+  plateNumber: String
+  brand: String
+  note: String
+  validUntil: String
+  v: Int
+  createdAt: String
+  updatedAt: String
+  createdBy: UserRelateToOneInput
+  updatedBy: UserRelateToOneInput
+  deletedAt: String
+  newId: String
+  dv: Int
+  sender: SenderFieldInput
+}
+
+input VehiclesCreateInput {
+  data: VehicleCreateInput
+}
+
 enum ExecutionAIFlowTaskHistoryRecordHistoryActionType {
   c
   u
@@ -93818,6 +94485,7 @@ enum WebhookSubscriptionModelType {
   B2BAppContext
   B2CApp
   Invoice
+  Vehicle
 }
 
 """ Determines which models the WebHook will be subscribed to. When model changes subscription task will be triggered to resolve changed data and send a webhook 
@@ -102025,6 +102693,33 @@ type Query {
   """ Retrieve the meta-data for the Document list. """
   _DocumentsMeta: _ListMeta
 
+  """ Search for all VehicleHistoryRecord items which match the where clause. 
+  """
+  allVehicleHistoryRecords(where: VehicleHistoryRecordWhereInput, search: String, sortBy: [SortVehicleHistoryRecordsBy!], orderBy: String, first: Int, skip: Int): [VehicleHistoryRecord]
+
+  """ Search for the VehicleHistoryRecord item with the matching ID. """
+  VehicleHistoryRecord(where: VehicleHistoryRecordWhereUniqueInput!): VehicleHistoryRecord
+
+  """ Perform a meta-query on all VehicleHistoryRecord items which match the where clause. 
+  """
+  _allVehicleHistoryRecordsMeta(where: VehicleHistoryRecordWhereInput, search: String, sortBy: [SortVehicleHistoryRecordsBy!], orderBy: String, first: Int, skip: Int): _QueryMeta
+
+  """ Retrieve the meta-data for the VehicleHistoryRecord list. """
+  _VehicleHistoryRecordsMeta: _ListMeta
+
+  """ Search for all Vehicle items which match the where clause. """
+  allVehicles(where: VehicleWhereInput, search: String, sortBy: [SortVehiclesBy!], orderBy: String, first: Int, skip: Int): [Vehicle]
+
+  """ Search for the Vehicle item with the matching ID. """
+  Vehicle(where: VehicleWhereUniqueInput!): Vehicle
+
+  """ Perform a meta-query on all Vehicle items which match the where clause. 
+  """
+  _allVehiclesMeta(where: VehicleWhereInput, search: String, sortBy: [SortVehiclesBy!], orderBy: String, first: Int, skip: Int): _QueryMeta
+
+  """ Retrieve the meta-data for the Vehicle list. """
+  _VehiclesMeta: _ListMeta
+
   """ Search for all ExecutionAIFlowTaskHistoryRecord items which match the where clause. 
   """
   allExecutionAIFlowTaskHistoryRecords(where: ExecutionAIFlowTaskHistoryRecordWhereInput, search: String, sortBy: [SortExecutionAIFlowTaskHistoryRecordsBy!], orderBy: String, first: Int, skip: Int): [ExecutionAIFlowTaskHistoryRecord]
@@ -108055,6 +108750,42 @@ type Mutation {
 
   """ Delete multiple Document items by ID. """
   deleteDocuments(ids: [ID!]): [Document]
+
+  """ Create a single VehicleHistoryRecord item. """
+  createVehicleHistoryRecord(data: VehicleHistoryRecordCreateInput): VehicleHistoryRecord
+
+  """ Create multiple VehicleHistoryRecord items. """
+  createVehicleHistoryRecords(data: [VehicleHistoryRecordsCreateInput]): [VehicleHistoryRecord]
+
+  """ Update a single VehicleHistoryRecord item by ID. """
+  updateVehicleHistoryRecord(id: ID!, data: VehicleHistoryRecordUpdateInput): VehicleHistoryRecord
+
+  """ Update multiple VehicleHistoryRecord items by ID. """
+  updateVehicleHistoryRecords(data: [VehicleHistoryRecordsUpdateInput]): [VehicleHistoryRecord]
+
+  """ Delete a single VehicleHistoryRecord item by ID. """
+  deleteVehicleHistoryRecord(id: ID!): VehicleHistoryRecord
+
+  """ Delete multiple VehicleHistoryRecord items by ID. """
+  deleteVehicleHistoryRecords(ids: [ID!]): [VehicleHistoryRecord]
+
+  """ Create a single Vehicle item. """
+  createVehicle(data: VehicleCreateInput): Vehicle
+
+  """ Create multiple Vehicle items. """
+  createVehicles(data: [VehiclesCreateInput]): [Vehicle]
+
+  """ Update a single Vehicle item by ID. """
+  updateVehicle(id: ID!, data: VehicleUpdateInput): Vehicle
+
+  """ Update multiple Vehicle items by ID. """
+  updateVehicles(data: [VehiclesUpdateInput]): [Vehicle]
+
+  """ Delete a single Vehicle item by ID. """
+  deleteVehicle(id: ID!): Vehicle
+
+  """ Delete multiple Vehicle items by ID. """
+  deleteVehicles(ids: [ID!]): [Vehicle]
 
   """ Create a single ExecutionAIFlowTaskHistoryRecord item. """
   createExecutionAIFlowTaskHistoryRecord(data: ExecutionAIFlowTaskHistoryRecordCreateInput): ExecutionAIFlowTaskHistoryRecord

@@ -4195,6 +4195,7 @@ export type B2BAppAccessRightSet = {
   canManageTicketComments?: Maybe<Scalars['Boolean']['output']>;
   canManageTicketFiles?: Maybe<Scalars['Boolean']['output']>;
   canManageTickets?: Maybe<Scalars['Boolean']['output']>;
+  canManageVehicles?: Maybe<Scalars['Boolean']['output']>;
   canReadB2BAccessTokens?: Maybe<Scalars['Boolean']['output']>;
   canReadBillingAccounts?: Maybe<Scalars['Boolean']['output']>;
   canReadBillingIntegrationOrganizationContexts?: Maybe<Scalars['Boolean']['output']>;
@@ -4223,6 +4224,7 @@ export type B2BAppAccessRightSet = {
   canReadTicketComments?: Maybe<Scalars['Boolean']['output']>;
   canReadTicketFiles?: Maybe<Scalars['Boolean']['output']>;
   canReadTickets?: Maybe<Scalars['Boolean']['output']>;
+  canReadVehicles?: Maybe<Scalars['Boolean']['output']>;
   createdAt?: Maybe<Scalars['String']['output']>;
   /**  Identifies a user, which has created this record. It is a technical connection, that can represent real users, as well as automated systems (bots, scripts). This field should not participate in business logic.  */
   createdBy?: Maybe<User>;
@@ -4284,6 +4286,7 @@ export type B2BAppAccessRightSetCreateInput = {
   canManageTicketComments?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTicketFiles?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTickets?: InputMaybe<Scalars['Boolean']['input']>;
+  canManageVehicles?: InputMaybe<Scalars['Boolean']['input']>;
   canReadB2BAccessTokens?: InputMaybe<Scalars['Boolean']['input']>;
   canReadBillingAccounts?: InputMaybe<Scalars['Boolean']['input']>;
   canReadBillingIntegrationOrganizationContexts?: InputMaybe<Scalars['Boolean']['input']>;
@@ -4311,6 +4314,7 @@ export type B2BAppAccessRightSetCreateInput = {
   canReadTicketComments?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTicketFiles?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTickets?: InputMaybe<Scalars['Boolean']['input']>;
+  canReadVehicles?: InputMaybe<Scalars['Boolean']['input']>;
   createdAt?: InputMaybe<Scalars['String']['input']>;
   createdBy?: InputMaybe<UserRelateToOneInput>;
   deletedAt?: InputMaybe<Scalars['String']['input']>;
@@ -4373,6 +4377,7 @@ export type B2BAppAccessRightSetHistoryRecord = {
   canManageTicketComments?: Maybe<Scalars['Boolean']['output']>;
   canManageTicketFiles?: Maybe<Scalars['Boolean']['output']>;
   canManageTickets?: Maybe<Scalars['Boolean']['output']>;
+  canManageVehicles?: Maybe<Scalars['Boolean']['output']>;
   canReadB2BAccessTokens?: Maybe<Scalars['Boolean']['output']>;
   canReadBillingAccounts?: Maybe<Scalars['Boolean']['output']>;
   canReadBillingIntegrationOrganizationContexts?: Maybe<Scalars['Boolean']['output']>;
@@ -4400,6 +4405,7 @@ export type B2BAppAccessRightSetHistoryRecord = {
   canReadTicketComments?: Maybe<Scalars['Boolean']['output']>;
   canReadTicketFiles?: Maybe<Scalars['Boolean']['output']>;
   canReadTickets?: Maybe<Scalars['Boolean']['output']>;
+  canReadVehicles?: Maybe<Scalars['Boolean']['output']>;
   createdAt?: Maybe<Scalars['String']['output']>;
   createdBy?: Maybe<Scalars['String']['output']>;
   deletedAt?: Maybe<Scalars['String']['output']>;
@@ -4456,6 +4462,7 @@ export type B2BAppAccessRightSetHistoryRecordCreateInput = {
   canManageTicketComments?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTicketFiles?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTickets?: InputMaybe<Scalars['Boolean']['input']>;
+  canManageVehicles?: InputMaybe<Scalars['Boolean']['input']>;
   canReadB2BAccessTokens?: InputMaybe<Scalars['Boolean']['input']>;
   canReadBillingAccounts?: InputMaybe<Scalars['Boolean']['input']>;
   canReadBillingIntegrationOrganizationContexts?: InputMaybe<Scalars['Boolean']['input']>;
@@ -4483,6 +4490,7 @@ export type B2BAppAccessRightSetHistoryRecordCreateInput = {
   canReadTicketComments?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTicketFiles?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTickets?: InputMaybe<Scalars['Boolean']['input']>;
+  canReadVehicles?: InputMaybe<Scalars['Boolean']['input']>;
   createdAt?: InputMaybe<Scalars['String']['input']>;
   createdBy?: InputMaybe<Scalars['String']['input']>;
   deletedAt?: InputMaybe<Scalars['String']['input']>;
@@ -4544,6 +4552,7 @@ export type B2BAppAccessRightSetHistoryRecordUpdateInput = {
   canManageTicketComments?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTicketFiles?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTickets?: InputMaybe<Scalars['Boolean']['input']>;
+  canManageVehicles?: InputMaybe<Scalars['Boolean']['input']>;
   canReadB2BAccessTokens?: InputMaybe<Scalars['Boolean']['input']>;
   canReadBillingAccounts?: InputMaybe<Scalars['Boolean']['input']>;
   canReadBillingIntegrationOrganizationContexts?: InputMaybe<Scalars['Boolean']['input']>;
@@ -4571,6 +4580,7 @@ export type B2BAppAccessRightSetHistoryRecordUpdateInput = {
   canReadTicketComments?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTicketFiles?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTickets?: InputMaybe<Scalars['Boolean']['input']>;
+  canReadVehicles?: InputMaybe<Scalars['Boolean']['input']>;
   createdAt?: InputMaybe<Scalars['String']['input']>;
   createdBy?: InputMaybe<Scalars['String']['input']>;
   deletedAt?: InputMaybe<Scalars['String']['input']>;
@@ -4666,6 +4676,8 @@ export type B2BAppAccessRightSetHistoryRecordWhereInput = {
   canManageTicketFiles_not?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTickets?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTickets_not?: InputMaybe<Scalars['Boolean']['input']>;
+  canManageVehicles?: InputMaybe<Scalars['Boolean']['input']>;
+  canManageVehicles_not?: InputMaybe<Scalars['Boolean']['input']>;
   canReadB2BAccessTokens?: InputMaybe<Scalars['Boolean']['input']>;
   canReadB2BAccessTokens_not?: InputMaybe<Scalars['Boolean']['input']>;
   canReadBillingAccounts?: InputMaybe<Scalars['Boolean']['input']>;
@@ -4720,6 +4732,8 @@ export type B2BAppAccessRightSetHistoryRecordWhereInput = {
   canReadTicketFiles_not?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTickets?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTickets_not?: InputMaybe<Scalars['Boolean']['input']>;
+  canReadVehicles?: InputMaybe<Scalars['Boolean']['input']>;
+  canReadVehicles_not?: InputMaybe<Scalars['Boolean']['input']>;
   createdAt?: InputMaybe<Scalars['String']['input']>;
   createdAt_gt?: InputMaybe<Scalars['String']['input']>;
   createdAt_gte?: InputMaybe<Scalars['String']['input']>;
@@ -4932,6 +4946,7 @@ export type B2BAppAccessRightSetUpdateInput = {
   canManageTicketComments?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTicketFiles?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTickets?: InputMaybe<Scalars['Boolean']['input']>;
+  canManageVehicles?: InputMaybe<Scalars['Boolean']['input']>;
   canReadB2BAccessTokens?: InputMaybe<Scalars['Boolean']['input']>;
   canReadBillingAccounts?: InputMaybe<Scalars['Boolean']['input']>;
   canReadBillingIntegrationOrganizationContexts?: InputMaybe<Scalars['Boolean']['input']>;
@@ -4959,6 +4974,7 @@ export type B2BAppAccessRightSetUpdateInput = {
   canReadTicketComments?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTicketFiles?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTickets?: InputMaybe<Scalars['Boolean']['input']>;
+  canReadVehicles?: InputMaybe<Scalars['Boolean']['input']>;
   createdAt?: InputMaybe<Scalars['String']['input']>;
   createdBy?: InputMaybe<UserRelateToOneInput>;
   deletedAt?: InputMaybe<Scalars['String']['input']>;
@@ -5049,6 +5065,8 @@ export type B2BAppAccessRightSetWhereInput = {
   canManageTicketFiles_not?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTickets?: InputMaybe<Scalars['Boolean']['input']>;
   canManageTickets_not?: InputMaybe<Scalars['Boolean']['input']>;
+  canManageVehicles?: InputMaybe<Scalars['Boolean']['input']>;
+  canManageVehicles_not?: InputMaybe<Scalars['Boolean']['input']>;
   canReadB2BAccessTokens?: InputMaybe<Scalars['Boolean']['input']>;
   canReadB2BAccessTokens_not?: InputMaybe<Scalars['Boolean']['input']>;
   canReadBillingAccounts?: InputMaybe<Scalars['Boolean']['input']>;
@@ -5103,6 +5121,8 @@ export type B2BAppAccessRightSetWhereInput = {
   canReadTicketFiles_not?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTickets?: InputMaybe<Scalars['Boolean']['input']>;
   canReadTickets_not?: InputMaybe<Scalars['Boolean']['input']>;
+  canReadVehicles?: InputMaybe<Scalars['Boolean']['input']>;
+  canReadVehicles_not?: InputMaybe<Scalars['Boolean']['input']>;
   createdAt?: InputMaybe<Scalars['String']['input']>;
   createdAt_gt?: InputMaybe<Scalars['String']['input']>;
   createdAt_gte?: InputMaybe<Scalars['String']['input']>;
@@ -49320,6 +49340,14 @@ export type Mutation = {
   createUserTicketCommentReadTimes?: Maybe<Array<Maybe<UserTicketCommentReadTime>>>;
   /**  Create multiple User items.  */
   createUsers?: Maybe<Array<Maybe<User>>>;
+  /**  Create a single Vehicle item.  */
+  createVehicle?: Maybe<Vehicle>;
+  /**  Create a single VehicleHistoryRecord item.  */
+  createVehicleHistoryRecord?: Maybe<VehicleHistoryRecord>;
+  /**  Create multiple VehicleHistoryRecord items.  */
+  createVehicleHistoryRecords?: Maybe<Array<Maybe<VehicleHistoryRecord>>>;
+  /**  Create multiple Vehicle items.  */
+  createVehicles?: Maybe<Array<Maybe<Vehicle>>>;
   /**  Create a single Webhook item.  */
   createWebhook?: Maybe<Webhook>;
   /**  Create a single WebhookHistoryRecord item.  */
@@ -50572,6 +50600,14 @@ export type Mutation = {
   deleteUserTicketCommentReadTimes?: Maybe<Array<Maybe<UserTicketCommentReadTime>>>;
   /**  Delete multiple User items by ID.  */
   deleteUsers?: Maybe<Array<Maybe<User>>>;
+  /**  Delete a single Vehicle item by ID.  */
+  deleteVehicle?: Maybe<Vehicle>;
+  /**  Delete a single VehicleHistoryRecord item by ID.  */
+  deleteVehicleHistoryRecord?: Maybe<VehicleHistoryRecord>;
+  /**  Delete multiple VehicleHistoryRecord items by ID.  */
+  deleteVehicleHistoryRecords?: Maybe<Array<Maybe<VehicleHistoryRecord>>>;
+  /**  Delete multiple Vehicle items by ID.  */
+  deleteVehicles?: Maybe<Array<Maybe<Vehicle>>>;
   /**  Delete a single Webhook item by ID.  */
   deleteWebhook?: Maybe<Webhook>;
   /**  Delete a single WebhookHistoryRecord item by ID.  */
@@ -55075,6 +55111,14 @@ export type Mutation = {
   updateUserTicketCommentReadTimes?: Maybe<Array<Maybe<UserTicketCommentReadTime>>>;
   /**  Update multiple User items by ID.  */
   updateUsers?: Maybe<Array<Maybe<User>>>;
+  /**  Update a single Vehicle item by ID.  */
+  updateVehicle?: Maybe<Vehicle>;
+  /**  Update a single VehicleHistoryRecord item by ID.  */
+  updateVehicleHistoryRecord?: Maybe<VehicleHistoryRecord>;
+  /**  Update multiple VehicleHistoryRecord items by ID.  */
+  updateVehicleHistoryRecords?: Maybe<Array<Maybe<VehicleHistoryRecord>>>;
+  /**  Update multiple Vehicle items by ID.  */
+  updateVehicles?: Maybe<Array<Maybe<Vehicle>>>;
   /**  Update a single Webhook item by ID.  */
   updateWebhook?: Maybe<Webhook>;
   /**  Update a single WebhookHistoryRecord item by ID.  */
@@ -58355,6 +58399,26 @@ export type MutationCreateUsersArgs = {
 };
 
 
+export type MutationCreateVehicleArgs = {
+  data?: InputMaybe<VehicleCreateInput>;
+};
+
+
+export type MutationCreateVehicleHistoryRecordArgs = {
+  data?: InputMaybe<VehicleHistoryRecordCreateInput>;
+};
+
+
+export type MutationCreateVehicleHistoryRecordsArgs = {
+  data?: InputMaybe<Array<InputMaybe<VehicleHistoryRecordsCreateInput>>>;
+};
+
+
+export type MutationCreateVehiclesArgs = {
+  data?: InputMaybe<Array<InputMaybe<VehiclesCreateInput>>>;
+};
+
+
 export type MutationCreateWebhookArgs = {
   data?: InputMaybe<WebhookCreateInput>;
 };
@@ -61481,6 +61545,26 @@ export type MutationDeleteUserTicketCommentReadTimesArgs = {
 
 
 export type MutationDeleteUsersArgs = {
+  ids?: InputMaybe<Array<Scalars['ID']['input']>>;
+};
+
+
+export type MutationDeleteVehicleArgs = {
+  id: Scalars['ID']['input'];
+};
+
+
+export type MutationDeleteVehicleHistoryRecordArgs = {
+  id: Scalars['ID']['input'];
+};
+
+
+export type MutationDeleteVehicleHistoryRecordsArgs = {
+  ids?: InputMaybe<Array<Scalars['ID']['input']>>;
+};
+
+
+export type MutationDeleteVehiclesArgs = {
   ids?: InputMaybe<Array<Scalars['ID']['input']>>;
 };
 
@@ -65175,6 +65259,28 @@ export type MutationUpdateUserTicketCommentReadTimesArgs = {
 
 export type MutationUpdateUsersArgs = {
   data?: InputMaybe<Array<InputMaybe<UsersUpdateInput>>>;
+};
+
+
+export type MutationUpdateVehicleArgs = {
+  data?: InputMaybe<VehicleUpdateInput>;
+  id: Scalars['ID']['input'];
+};
+
+
+export type MutationUpdateVehicleHistoryRecordArgs = {
+  data?: InputMaybe<VehicleHistoryRecordUpdateInput>;
+  id: Scalars['ID']['input'];
+};
+
+
+export type MutationUpdateVehicleHistoryRecordsArgs = {
+  data?: InputMaybe<Array<InputMaybe<VehicleHistoryRecordsUpdateInput>>>;
+};
+
+
+export type MutationUpdateVehiclesArgs = {
+  data?: InputMaybe<Array<InputMaybe<VehiclesUpdateInput>>>;
 };
 
 
@@ -79750,6 +79856,10 @@ export type Query = {
   UserTicketCommentReadTime?: Maybe<UserTicketCommentReadTime>;
   /**  Search for the UserTicketCommentReadTimeHistoryRecord item with the matching ID.  */
   UserTicketCommentReadTimeHistoryRecord?: Maybe<UserTicketCommentReadTimeHistoryRecord>;
+  /**  Search for the Vehicle item with the matching ID.  */
+  Vehicle?: Maybe<Vehicle>;
+  /**  Search for the VehicleHistoryRecord item with the matching ID.  */
+  VehicleHistoryRecord?: Maybe<VehicleHistoryRecord>;
   /**  Search for the Webhook item with the matching ID.  */
   Webhook?: Maybe<Webhook>;
   /**  Search for the WebhookHistoryRecord item with the matching ID.  */
@@ -80376,6 +80486,10 @@ export type Query = {
   _UserTicketCommentReadTimesMeta?: Maybe<_ListMeta>;
   /**  Retrieve the meta-data for the User list.  */
   _UsersMeta?: Maybe<_ListMeta>;
+  /**  Retrieve the meta-data for the VehicleHistoryRecord list.  */
+  _VehicleHistoryRecordsMeta?: Maybe<_ListMeta>;
+  /**  Retrieve the meta-data for the Vehicle list.  */
+  _VehiclesMeta?: Maybe<_ListMeta>;
   /**  Retrieve the meta-data for the WebhookHistoryRecord list.  */
   _WebhookHistoryRecordsMeta?: Maybe<_ListMeta>;
   /**  Retrieve the meta-data for the WebhookPayload list.  */
@@ -81052,6 +81166,10 @@ export type Query = {
   _allUserTicketCommentReadTimesMeta?: Maybe<_QueryMeta>;
   /**  Perform a meta-query on all User items which match the where clause.  */
   _allUsersMeta?: Maybe<_QueryMeta>;
+  /**  Perform a meta-query on all VehicleHistoryRecord items which match the where clause.  */
+  _allVehicleHistoryRecordsMeta?: Maybe<_QueryMeta>;
+  /**  Perform a meta-query on all Vehicle items which match the where clause.  */
+  _allVehiclesMeta?: Maybe<_QueryMeta>;
   /**  Perform a meta-query on all WebhookHistoryRecord items which match the where clause.  */
   _allWebhookHistoryRecordsMeta?: Maybe<_QueryMeta>;
   /**  Perform a meta-query on all WebhookPayload items which match the where clause.  */
@@ -81683,6 +81801,10 @@ export type Query = {
   allUserTicketCommentReadTimes?: Maybe<Array<Maybe<UserTicketCommentReadTime>>>;
   /**  Search for all User items which match the where clause.  */
   allUsers?: Maybe<Array<Maybe<User>>>;
+  /**  Search for all VehicleHistoryRecord items which match the where clause.  */
+  allVehicleHistoryRecords?: Maybe<Array<Maybe<VehicleHistoryRecord>>>;
+  /**  Search for all Vehicle items which match the where clause.  */
+  allVehicles?: Maybe<Array<Maybe<Vehicle>>>;
   /**  Search for all WebhookHistoryRecord items which match the where clause.  */
   allWebhookHistoryRecords?: Maybe<Array<Maybe<WebhookHistoryRecord>>>;
   /**  Search for all WebhookPayload items which match the where clause.  */
@@ -83535,6 +83657,16 @@ export type QueryUserTicketCommentReadTimeArgs = {
 
 export type QueryUserTicketCommentReadTimeHistoryRecordArgs = {
   where: UserTicketCommentReadTimeHistoryRecordWhereUniqueInput;
+};
+
+
+export type QueryVehicleArgs = {
+  where: VehicleWhereUniqueInput;
+};
+
+
+export type QueryVehicleHistoryRecordArgs = {
+  where: VehicleHistoryRecordWhereUniqueInput;
 };
 
 
@@ -86650,6 +86782,26 @@ export type Query_AllUsersMetaArgs = {
   skip?: InputMaybe<Scalars['Int']['input']>;
   sortBy?: InputMaybe<Array<SortUsersBy>>;
   where?: InputMaybe<UserWhereInput>;
+};
+
+
+export type Query_AllVehicleHistoryRecordsMetaArgs = {
+  first?: InputMaybe<Scalars['Int']['input']>;
+  orderBy?: InputMaybe<Scalars['String']['input']>;
+  search?: InputMaybe<Scalars['String']['input']>;
+  skip?: InputMaybe<Scalars['Int']['input']>;
+  sortBy?: InputMaybe<Array<SortVehicleHistoryRecordsBy>>;
+  where?: InputMaybe<VehicleHistoryRecordWhereInput>;
+};
+
+
+export type Query_AllVehiclesMetaArgs = {
+  first?: InputMaybe<Scalars['Int']['input']>;
+  orderBy?: InputMaybe<Scalars['String']['input']>;
+  search?: InputMaybe<Scalars['String']['input']>;
+  skip?: InputMaybe<Scalars['Int']['input']>;
+  sortBy?: InputMaybe<Array<SortVehiclesBy>>;
+  where?: InputMaybe<VehicleWhereInput>;
 };
 
 
@@ -89806,6 +89958,26 @@ export type QueryAllUsersArgs = {
   skip?: InputMaybe<Scalars['Int']['input']>;
   sortBy?: InputMaybe<Array<SortUsersBy>>;
   where?: InputMaybe<UserWhereInput>;
+};
+
+
+export type QueryAllVehicleHistoryRecordsArgs = {
+  first?: InputMaybe<Scalars['Int']['input']>;
+  orderBy?: InputMaybe<Scalars['String']['input']>;
+  search?: InputMaybe<Scalars['String']['input']>;
+  skip?: InputMaybe<Scalars['Int']['input']>;
+  sortBy?: InputMaybe<Array<SortVehicleHistoryRecordsBy>>;
+  where?: InputMaybe<VehicleHistoryRecordWhereInput>;
+};
+
+
+export type QueryAllVehiclesArgs = {
+  first?: InputMaybe<Scalars['Int']['input']>;
+  orderBy?: InputMaybe<Scalars['String']['input']>;
+  search?: InputMaybe<Scalars['String']['input']>;
+  skip?: InputMaybe<Scalars['Int']['input']>;
+  sortBy?: InputMaybe<Array<SortVehiclesBy>>;
+  where?: InputMaybe<VehicleWhereInput>;
 };
 
 
@@ -94878,6 +95050,8 @@ export enum SortB2BAppAccessRightSetHistoryRecordsBy {
   CanManageTicketFilesDesc = 'canManageTicketFiles_DESC',
   CanManageTicketsAsc = 'canManageTickets_ASC',
   CanManageTicketsDesc = 'canManageTickets_DESC',
+  CanManageVehiclesAsc = 'canManageVehicles_ASC',
+  CanManageVehiclesDesc = 'canManageVehicles_DESC',
   CanReadB2BAccessTokensAsc = 'canReadB2BAccessTokens_ASC',
   CanReadB2BAccessTokensDesc = 'canReadB2BAccessTokens_DESC',
   CanReadBillingAccountsAsc = 'canReadBillingAccounts_ASC',
@@ -94932,6 +95106,8 @@ export enum SortB2BAppAccessRightSetHistoryRecordsBy {
   CanReadTicketFilesDesc = 'canReadTicketFiles_DESC',
   CanReadTicketsAsc = 'canReadTickets_ASC',
   CanReadTicketsDesc = 'canReadTickets_DESC',
+  CanReadVehiclesAsc = 'canReadVehicles_ASC',
+  CanReadVehiclesDesc = 'canReadVehicles_DESC',
   CreatedAtAsc = 'createdAt_ASC',
   CreatedAtDesc = 'createdAt_DESC',
   DeletedAtAsc = 'deletedAt_ASC',
@@ -95031,6 +95207,8 @@ export enum SortB2BAppAccessRightSetsBy {
   CanManageTicketFilesDesc = 'canManageTicketFiles_DESC',
   CanManageTicketsAsc = 'canManageTickets_ASC',
   CanManageTicketsDesc = 'canManageTickets_DESC',
+  CanManageVehiclesAsc = 'canManageVehicles_ASC',
+  CanManageVehiclesDesc = 'canManageVehicles_DESC',
   CanReadB2BAccessTokensAsc = 'canReadB2BAccessTokens_ASC',
   CanReadB2BAccessTokensDesc = 'canReadB2BAccessTokens_DESC',
   CanReadBillingAccountsAsc = 'canReadBillingAccounts_ASC',
@@ -95085,6 +95263,8 @@ export enum SortB2BAppAccessRightSetsBy {
   CanReadTicketFilesDesc = 'canReadTicketFiles_DESC',
   CanReadTicketsAsc = 'canReadTickets_ASC',
   CanReadTicketsDesc = 'canReadTickets_DESC',
+  CanReadVehiclesAsc = 'canReadVehicles_ASC',
+  CanReadVehiclesDesc = 'canReadVehicles_DESC',
   CreatedAtAsc = 'createdAt_ASC',
   CreatedAtDesc = 'createdAt_DESC',
   CreatedByAsc = 'createdBy_ASC',
@@ -104816,6 +104996,74 @@ export enum SortUsersBy {
   UpdatedByDesc = 'updatedBy_DESC',
   VAsc = 'v_ASC',
   VDesc = 'v_DESC'
+}
+
+export enum SortVehicleHistoryRecordsBy {
+  BrandAsc = 'brand_ASC',
+  BrandDesc = 'brand_DESC',
+  CreatedAtAsc = 'createdAt_ASC',
+  CreatedAtDesc = 'createdAt_DESC',
+  DeletedAtAsc = 'deletedAt_ASC',
+  DeletedAtDesc = 'deletedAt_DESC',
+  DvAsc = 'dv_ASC',
+  DvDesc = 'dv_DESC',
+  HistoryActionAsc = 'history_action_ASC',
+  HistoryActionDesc = 'history_action_DESC',
+  HistoryDateAsc = 'history_date_ASC',
+  HistoryDateDesc = 'history_date_DESC',
+  IdAsc = 'id_ASC',
+  IdDesc = 'id_DESC',
+  NoteAsc = 'note_ASC',
+  NoteDesc = 'note_DESC',
+  PlateNumberAsc = 'plateNumber_ASC',
+  PlateNumberDesc = 'plateNumber_DESC',
+  UnitNameAsc = 'unitName_ASC',
+  UnitNameDesc = 'unitName_DESC',
+  UnitTypeAsc = 'unitType_ASC',
+  UnitTypeDesc = 'unitType_DESC',
+  UpdatedAtAsc = 'updatedAt_ASC',
+  UpdatedAtDesc = 'updatedAt_DESC',
+  VAsc = 'v_ASC',
+  VDesc = 'v_DESC',
+  ValidUntilAsc = 'validUntil_ASC',
+  ValidUntilDesc = 'validUntil_DESC'
+}
+
+export enum SortVehiclesBy {
+  BrandAsc = 'brand_ASC',
+  BrandDesc = 'brand_DESC',
+  ContactAsc = 'contact_ASC',
+  ContactDesc = 'contact_DESC',
+  CreatedAtAsc = 'createdAt_ASC',
+  CreatedAtDesc = 'createdAt_DESC',
+  CreatedByAsc = 'createdBy_ASC',
+  CreatedByDesc = 'createdBy_DESC',
+  DeletedAtAsc = 'deletedAt_ASC',
+  DeletedAtDesc = 'deletedAt_DESC',
+  DvAsc = 'dv_ASC',
+  DvDesc = 'dv_DESC',
+  IdAsc = 'id_ASC',
+  IdDesc = 'id_DESC',
+  NoteAsc = 'note_ASC',
+  NoteDesc = 'note_DESC',
+  OrganizationAsc = 'organization_ASC',
+  OrganizationDesc = 'organization_DESC',
+  PlateNumberAsc = 'plateNumber_ASC',
+  PlateNumberDesc = 'plateNumber_DESC',
+  PropertyAsc = 'property_ASC',
+  PropertyDesc = 'property_DESC',
+  UnitNameAsc = 'unitName_ASC',
+  UnitNameDesc = 'unitName_DESC',
+  UnitTypeAsc = 'unitType_ASC',
+  UnitTypeDesc = 'unitType_DESC',
+  UpdatedAtAsc = 'updatedAt_ASC',
+  UpdatedAtDesc = 'updatedAt_DESC',
+  UpdatedByAsc = 'updatedBy_ASC',
+  UpdatedByDesc = 'updatedBy_DESC',
+  VAsc = 'v_ASC',
+  VDesc = 'v_DESC',
+  ValidUntilAsc = 'validUntil_ASC',
+  ValidUntilDesc = 'validUntil_DESC'
 }
 
 export enum SortWebhookHistoryRecordsBy {
@@ -122255,6 +122503,558 @@ export type ValidateQrCodeReceiptCategoryOutput = {
   name: Scalars['String']['output'];
 };
 
+/**  Vehicle of a resident, registered for a unit (apartment) of a property. Active vehicles are allowed to enter the property parking for free. Parking systems (for example Hutuch Parking) receive changes of this list via webhooks and open the barrier for these plates  */
+export type Vehicle = {
+  __typename?: 'Vehicle';
+  /**
+   * This virtual field will be resolved in one of the following ways (in this order):
+   *  1. Execution of 'labelResolver' set on the Vehicle List config, or
+   *  2. As an alias to the field set on 'labelField' in the Vehicle List config, or
+   *  3. As an alias to a 'name' field on the Vehicle List (if one exists), or
+   *  4. As an alias to the 'id' field on the Vehicle List.
+   */
+  _label_?: Maybe<Scalars['String']['output']>;
+  /**  Brand and model of the vehicle, for example "Toyota Prius"  */
+  brand?: Maybe<Scalars['String']['output']>;
+  /**  Resident contact, who owns this vehicle. When the contact is deleted (resident moved out), the vehicle is deleted too  */
+  contact?: Maybe<Contact>;
+  createdAt?: Maybe<Scalars['String']['output']>;
+  /**  Identifies a user, which has created this record. It is a technical connection, that can represent real users, as well as automated systems (bots, scripts). This field should not participate in business logic.  */
+  createdBy?: Maybe<User>;
+  deletedAt?: Maybe<Scalars['String']['output']>;
+  /**  Data structure Version  */
+  dv?: Maybe<Scalars['Int']['output']>;
+  id: Scalars['ID']['output'];
+  newId?: Maybe<Scalars['String']['output']>;
+  /**  Any comment of the property manager  */
+  note?: Maybe<Scalars['String']['output']>;
+  /**  Ref to the organization. The object will be deleted if the organization ceases to exist  */
+  organization?: Maybe<Organization>;
+  /**  Normalized license plate number: upper case, without spaces and dashes. For example "1234УБА"  */
+  plateNumber?: Maybe<Scalars['String']['output']>;
+  /**  Property, whose parking this vehicle is allowed to use  */
+  property?: Maybe<Property>;
+  /**  Client-side device identification used for the anti-fraud detection. Example `{ "dv":1, "fingerprint":"VaxSw2aXZa"}`. Where the `fingerprint` should be the same for the same devices and it's not linked to the user ID. It's the device ID like browser / mobile application / remote system  */
+  sender?: Maybe<SenderField>;
+  /**  Unit (apartment) number, which owns this vehicle  */
+  unitName?: Maybe<Scalars['String']['output']>;
+  /**  Type of unit, such as parking lot or flat. Default value: "flat"  */
+  unitType?: Maybe<VehicleUnitTypeType>;
+  updatedAt?: Maybe<Scalars['String']['output']>;
+  /**  Identifies a user, which has updated this record. It is a technical connection, that can represent real users, as well as automated systems (bots, scripts). This field should not participate in business logic.  */
+  updatedBy?: Maybe<User>;
+  v?: Maybe<Scalars['Int']['output']>;
+  /**  Until this moment the vehicle can enter the parking. Empty means without limit  */
+  validUntil?: Maybe<Scalars['String']['output']>;
+};
+
+export type VehicleCreateInput = {
+  brand?: InputMaybe<Scalars['String']['input']>;
+  contact?: InputMaybe<ContactRelateToOneInput>;
+  createdAt?: InputMaybe<Scalars['String']['input']>;
+  createdBy?: InputMaybe<UserRelateToOneInput>;
+  deletedAt?: InputMaybe<Scalars['String']['input']>;
+  dv?: InputMaybe<Scalars['Int']['input']>;
+  newId?: InputMaybe<Scalars['String']['input']>;
+  note?: InputMaybe<Scalars['String']['input']>;
+  organization?: InputMaybe<OrganizationRelateToOneInput>;
+  plateNumber?: InputMaybe<Scalars['String']['input']>;
+  property?: InputMaybe<PropertyRelateToOneInput>;
+  sender?: InputMaybe<SenderFieldInput>;
+  unitName?: InputMaybe<Scalars['String']['input']>;
+  unitType?: InputMaybe<VehicleUnitTypeType>;
+  updatedAt?: InputMaybe<Scalars['String']['input']>;
+  updatedBy?: InputMaybe<UserRelateToOneInput>;
+  v?: InputMaybe<Scalars['Int']['input']>;
+  validUntil?: InputMaybe<Scalars['String']['input']>;
+};
+
+/**  A keystone list  */
+export type VehicleHistoryRecord = {
+  __typename?: 'VehicleHistoryRecord';
+  /**
+   * This virtual field will be resolved in one of the following ways (in this order):
+   *  1. Execution of 'labelResolver' set on the VehicleHistoryRecord List config, or
+   *  2. As an alias to the field set on 'labelField' in the VehicleHistoryRecord List config, or
+   *  3. As an alias to a 'name' field on the VehicleHistoryRecord List (if one exists), or
+   *  4. As an alias to the 'id' field on the VehicleHistoryRecord List.
+   */
+  _label_?: Maybe<Scalars['String']['output']>;
+  brand?: Maybe<Scalars['String']['output']>;
+  contact?: Maybe<Scalars['String']['output']>;
+  createdAt?: Maybe<Scalars['String']['output']>;
+  createdBy?: Maybe<Scalars['String']['output']>;
+  deletedAt?: Maybe<Scalars['String']['output']>;
+  dv?: Maybe<Scalars['Int']['output']>;
+  history_action?: Maybe<VehicleHistoryRecordHistoryActionType>;
+  history_date?: Maybe<Scalars['String']['output']>;
+  history_id?: Maybe<Scalars['String']['output']>;
+  id: Scalars['ID']['output'];
+  newId?: Maybe<Scalars['JSON']['output']>;
+  note?: Maybe<Scalars['String']['output']>;
+  organization?: Maybe<Scalars['String']['output']>;
+  plateNumber?: Maybe<Scalars['String']['output']>;
+  property?: Maybe<Scalars['String']['output']>;
+  sender?: Maybe<Scalars['JSON']['output']>;
+  unitName?: Maybe<Scalars['String']['output']>;
+  unitType?: Maybe<Scalars['String']['output']>;
+  updatedAt?: Maybe<Scalars['String']['output']>;
+  updatedBy?: Maybe<Scalars['String']['output']>;
+  v?: Maybe<Scalars['Int']['output']>;
+  validUntil?: Maybe<Scalars['String']['output']>;
+};
+
+export type VehicleHistoryRecordCreateInput = {
+  brand?: InputMaybe<Scalars['String']['input']>;
+  contact?: InputMaybe<Scalars['String']['input']>;
+  createdAt?: InputMaybe<Scalars['String']['input']>;
+  createdBy?: InputMaybe<Scalars['String']['input']>;
+  deletedAt?: InputMaybe<Scalars['String']['input']>;
+  dv?: InputMaybe<Scalars['Int']['input']>;
+  history_action?: InputMaybe<VehicleHistoryRecordHistoryActionType>;
+  history_date?: InputMaybe<Scalars['String']['input']>;
+  history_id?: InputMaybe<Scalars['String']['input']>;
+  newId?: InputMaybe<Scalars['JSON']['input']>;
+  note?: InputMaybe<Scalars['String']['input']>;
+  organization?: InputMaybe<Scalars['String']['input']>;
+  plateNumber?: InputMaybe<Scalars['String']['input']>;
+  property?: InputMaybe<Scalars['String']['input']>;
+  sender?: InputMaybe<Scalars['JSON']['input']>;
+  unitName?: InputMaybe<Scalars['String']['input']>;
+  unitType?: InputMaybe<Scalars['String']['input']>;
+  updatedAt?: InputMaybe<Scalars['String']['input']>;
+  updatedBy?: InputMaybe<Scalars['String']['input']>;
+  v?: InputMaybe<Scalars['Int']['input']>;
+  validUntil?: InputMaybe<Scalars['String']['input']>;
+};
+
+export enum VehicleHistoryRecordHistoryActionType {
+  C = 'c',
+  D = 'd',
+  U = 'u'
+}
+
+export type VehicleHistoryRecordUpdateInput = {
+  brand?: InputMaybe<Scalars['String']['input']>;
+  contact?: InputMaybe<Scalars['String']['input']>;
+  createdAt?: InputMaybe<Scalars['String']['input']>;
+  createdBy?: InputMaybe<Scalars['String']['input']>;
+  deletedAt?: InputMaybe<Scalars['String']['input']>;
+  dv?: InputMaybe<Scalars['Int']['input']>;
+  history_action?: InputMaybe<VehicleHistoryRecordHistoryActionType>;
+  history_date?: InputMaybe<Scalars['String']['input']>;
+  history_id?: InputMaybe<Scalars['String']['input']>;
+  newId?: InputMaybe<Scalars['JSON']['input']>;
+  note?: InputMaybe<Scalars['String']['input']>;
+  organization?: InputMaybe<Scalars['String']['input']>;
+  plateNumber?: InputMaybe<Scalars['String']['input']>;
+  property?: InputMaybe<Scalars['String']['input']>;
+  sender?: InputMaybe<Scalars['JSON']['input']>;
+  unitName?: InputMaybe<Scalars['String']['input']>;
+  unitType?: InputMaybe<Scalars['String']['input']>;
+  updatedAt?: InputMaybe<Scalars['String']['input']>;
+  updatedBy?: InputMaybe<Scalars['String']['input']>;
+  v?: InputMaybe<Scalars['Int']['input']>;
+  validUntil?: InputMaybe<Scalars['String']['input']>;
+};
+
+export type VehicleHistoryRecordWhereInput = {
+  AND?: InputMaybe<Array<InputMaybe<VehicleHistoryRecordWhereInput>>>;
+  OR?: InputMaybe<Array<InputMaybe<VehicleHistoryRecordWhereInput>>>;
+  brand?: InputMaybe<Scalars['String']['input']>;
+  brand_contains?: InputMaybe<Scalars['String']['input']>;
+  brand_contains_i?: InputMaybe<Scalars['String']['input']>;
+  brand_ends_with?: InputMaybe<Scalars['String']['input']>;
+  brand_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  brand_i?: InputMaybe<Scalars['String']['input']>;
+  brand_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  brand_not?: InputMaybe<Scalars['String']['input']>;
+  brand_not_contains?: InputMaybe<Scalars['String']['input']>;
+  brand_not_contains_i?: InputMaybe<Scalars['String']['input']>;
+  brand_not_ends_with?: InputMaybe<Scalars['String']['input']>;
+  brand_not_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  brand_not_i?: InputMaybe<Scalars['String']['input']>;
+  brand_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  brand_not_starts_with?: InputMaybe<Scalars['String']['input']>;
+  brand_not_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  brand_starts_with?: InputMaybe<Scalars['String']['input']>;
+  brand_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  contact?: InputMaybe<Scalars['String']['input']>;
+  contact_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  contact_not?: InputMaybe<Scalars['String']['input']>;
+  contact_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  createdAt?: InputMaybe<Scalars['String']['input']>;
+  createdAt_gt?: InputMaybe<Scalars['String']['input']>;
+  createdAt_gte?: InputMaybe<Scalars['String']['input']>;
+  createdAt_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  createdAt_lt?: InputMaybe<Scalars['String']['input']>;
+  createdAt_lte?: InputMaybe<Scalars['String']['input']>;
+  createdAt_not?: InputMaybe<Scalars['String']['input']>;
+  createdAt_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  createdBy?: InputMaybe<Scalars['String']['input']>;
+  createdBy_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  createdBy_not?: InputMaybe<Scalars['String']['input']>;
+  createdBy_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  deletedAt?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_gt?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_gte?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  deletedAt_lt?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_lte?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_not?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  dv?: InputMaybe<Scalars['Int']['input']>;
+  dv_gt?: InputMaybe<Scalars['Int']['input']>;
+  dv_gte?: InputMaybe<Scalars['Int']['input']>;
+  dv_in?: InputMaybe<Array<InputMaybe<Scalars['Int']['input']>>>;
+  dv_lt?: InputMaybe<Scalars['Int']['input']>;
+  dv_lte?: InputMaybe<Scalars['Int']['input']>;
+  dv_not?: InputMaybe<Scalars['Int']['input']>;
+  dv_not_in?: InputMaybe<Array<InputMaybe<Scalars['Int']['input']>>>;
+  history_action?: InputMaybe<VehicleHistoryRecordHistoryActionType>;
+  history_action_in?: InputMaybe<Array<InputMaybe<VehicleHistoryRecordHistoryActionType>>>;
+  history_action_not?: InputMaybe<VehicleHistoryRecordHistoryActionType>;
+  history_action_not_in?: InputMaybe<Array<InputMaybe<VehicleHistoryRecordHistoryActionType>>>;
+  history_date?: InputMaybe<Scalars['String']['input']>;
+  history_date_gt?: InputMaybe<Scalars['String']['input']>;
+  history_date_gte?: InputMaybe<Scalars['String']['input']>;
+  history_date_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  history_date_lt?: InputMaybe<Scalars['String']['input']>;
+  history_date_lte?: InputMaybe<Scalars['String']['input']>;
+  history_date_not?: InputMaybe<Scalars['String']['input']>;
+  history_date_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  history_id?: InputMaybe<Scalars['String']['input']>;
+  history_id_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  history_id_not?: InputMaybe<Scalars['String']['input']>;
+  history_id_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  id?: InputMaybe<Scalars['ID']['input']>;
+  id_in?: InputMaybe<Array<InputMaybe<Scalars['ID']['input']>>>;
+  id_not?: InputMaybe<Scalars['ID']['input']>;
+  id_not_in?: InputMaybe<Array<InputMaybe<Scalars['ID']['input']>>>;
+  newId?: InputMaybe<Scalars['JSON']['input']>;
+  newId_in?: InputMaybe<Array<InputMaybe<Scalars['JSON']['input']>>>;
+  newId_not?: InputMaybe<Scalars['JSON']['input']>;
+  newId_not_in?: InputMaybe<Array<InputMaybe<Scalars['JSON']['input']>>>;
+  note?: InputMaybe<Scalars['String']['input']>;
+  note_contains?: InputMaybe<Scalars['String']['input']>;
+  note_contains_i?: InputMaybe<Scalars['String']['input']>;
+  note_ends_with?: InputMaybe<Scalars['String']['input']>;
+  note_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  note_i?: InputMaybe<Scalars['String']['input']>;
+  note_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  note_not?: InputMaybe<Scalars['String']['input']>;
+  note_not_contains?: InputMaybe<Scalars['String']['input']>;
+  note_not_contains_i?: InputMaybe<Scalars['String']['input']>;
+  note_not_ends_with?: InputMaybe<Scalars['String']['input']>;
+  note_not_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  note_not_i?: InputMaybe<Scalars['String']['input']>;
+  note_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  note_not_starts_with?: InputMaybe<Scalars['String']['input']>;
+  note_not_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  note_starts_with?: InputMaybe<Scalars['String']['input']>;
+  note_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  organization?: InputMaybe<Scalars['String']['input']>;
+  organization_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  organization_not?: InputMaybe<Scalars['String']['input']>;
+  organization_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  plateNumber?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_contains?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_contains_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_ends_with?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  plateNumber_not?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_contains?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_contains_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_ends_with?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  plateNumber_not_starts_with?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_starts_with?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  property?: InputMaybe<Scalars['String']['input']>;
+  property_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  property_not?: InputMaybe<Scalars['String']['input']>;
+  property_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  sender?: InputMaybe<Scalars['JSON']['input']>;
+  sender_in?: InputMaybe<Array<InputMaybe<Scalars['JSON']['input']>>>;
+  sender_not?: InputMaybe<Scalars['JSON']['input']>;
+  sender_not_in?: InputMaybe<Array<InputMaybe<Scalars['JSON']['input']>>>;
+  unitName?: InputMaybe<Scalars['String']['input']>;
+  unitName_contains?: InputMaybe<Scalars['String']['input']>;
+  unitName_contains_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_ends_with?: InputMaybe<Scalars['String']['input']>;
+  unitName_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  unitName_not?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_contains?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_contains_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_ends_with?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  unitName_not_starts_with?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_starts_with?: InputMaybe<Scalars['String']['input']>;
+  unitName_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  unitType?: InputMaybe<Scalars['String']['input']>;
+  unitType_contains?: InputMaybe<Scalars['String']['input']>;
+  unitType_contains_i?: InputMaybe<Scalars['String']['input']>;
+  unitType_ends_with?: InputMaybe<Scalars['String']['input']>;
+  unitType_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  unitType_i?: InputMaybe<Scalars['String']['input']>;
+  unitType_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  unitType_not?: InputMaybe<Scalars['String']['input']>;
+  unitType_not_contains?: InputMaybe<Scalars['String']['input']>;
+  unitType_not_contains_i?: InputMaybe<Scalars['String']['input']>;
+  unitType_not_ends_with?: InputMaybe<Scalars['String']['input']>;
+  unitType_not_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  unitType_not_i?: InputMaybe<Scalars['String']['input']>;
+  unitType_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  unitType_not_starts_with?: InputMaybe<Scalars['String']['input']>;
+  unitType_not_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  unitType_starts_with?: InputMaybe<Scalars['String']['input']>;
+  unitType_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  updatedAt?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_gt?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_gte?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  updatedAt_lt?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_lte?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_not?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  updatedBy?: InputMaybe<Scalars['String']['input']>;
+  updatedBy_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  updatedBy_not?: InputMaybe<Scalars['String']['input']>;
+  updatedBy_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  v?: InputMaybe<Scalars['Int']['input']>;
+  v_gt?: InputMaybe<Scalars['Int']['input']>;
+  v_gte?: InputMaybe<Scalars['Int']['input']>;
+  v_in?: InputMaybe<Array<InputMaybe<Scalars['Int']['input']>>>;
+  v_lt?: InputMaybe<Scalars['Int']['input']>;
+  v_lte?: InputMaybe<Scalars['Int']['input']>;
+  v_not?: InputMaybe<Scalars['Int']['input']>;
+  v_not_in?: InputMaybe<Array<InputMaybe<Scalars['Int']['input']>>>;
+  validUntil?: InputMaybe<Scalars['String']['input']>;
+  validUntil_gt?: InputMaybe<Scalars['String']['input']>;
+  validUntil_gte?: InputMaybe<Scalars['String']['input']>;
+  validUntil_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  validUntil_lt?: InputMaybe<Scalars['String']['input']>;
+  validUntil_lte?: InputMaybe<Scalars['String']['input']>;
+  validUntil_not?: InputMaybe<Scalars['String']['input']>;
+  validUntil_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+};
+
+export type VehicleHistoryRecordWhereUniqueInput = {
+  id: Scalars['ID']['input'];
+};
+
+export type VehicleHistoryRecordsCreateInput = {
+  data?: InputMaybe<VehicleHistoryRecordCreateInput>;
+};
+
+export type VehicleHistoryRecordsUpdateInput = {
+  data?: InputMaybe<VehicleHistoryRecordUpdateInput>;
+  id: Scalars['ID']['input'];
+};
+
+export enum VehicleUnitTypeType {
+  Apartment = 'apartment',
+  Commercial = 'commercial',
+  Flat = 'flat',
+  Parking = 'parking',
+  Warehouse = 'warehouse'
+}
+
+export type VehicleUpdateInput = {
+  brand?: InputMaybe<Scalars['String']['input']>;
+  contact?: InputMaybe<ContactRelateToOneInput>;
+  createdAt?: InputMaybe<Scalars['String']['input']>;
+  createdBy?: InputMaybe<UserRelateToOneInput>;
+  deletedAt?: InputMaybe<Scalars['String']['input']>;
+  dv?: InputMaybe<Scalars['Int']['input']>;
+  newId?: InputMaybe<Scalars['String']['input']>;
+  note?: InputMaybe<Scalars['String']['input']>;
+  organization?: InputMaybe<OrganizationRelateToOneInput>;
+  plateNumber?: InputMaybe<Scalars['String']['input']>;
+  property?: InputMaybe<PropertyRelateToOneInput>;
+  sender?: InputMaybe<SenderFieldInput>;
+  unitName?: InputMaybe<Scalars['String']['input']>;
+  unitType?: InputMaybe<VehicleUnitTypeType>;
+  updatedAt?: InputMaybe<Scalars['String']['input']>;
+  updatedBy?: InputMaybe<UserRelateToOneInput>;
+  v?: InputMaybe<Scalars['Int']['input']>;
+  validUntil?: InputMaybe<Scalars['String']['input']>;
+};
+
+export type VehicleWhereInput = {
+  AND?: InputMaybe<Array<InputMaybe<VehicleWhereInput>>>;
+  OR?: InputMaybe<Array<InputMaybe<VehicleWhereInput>>>;
+  brand?: InputMaybe<Scalars['String']['input']>;
+  brand_contains?: InputMaybe<Scalars['String']['input']>;
+  brand_contains_i?: InputMaybe<Scalars['String']['input']>;
+  brand_ends_with?: InputMaybe<Scalars['String']['input']>;
+  brand_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  brand_i?: InputMaybe<Scalars['String']['input']>;
+  brand_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  brand_not?: InputMaybe<Scalars['String']['input']>;
+  brand_not_contains?: InputMaybe<Scalars['String']['input']>;
+  brand_not_contains_i?: InputMaybe<Scalars['String']['input']>;
+  brand_not_ends_with?: InputMaybe<Scalars['String']['input']>;
+  brand_not_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  brand_not_i?: InputMaybe<Scalars['String']['input']>;
+  brand_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  brand_not_starts_with?: InputMaybe<Scalars['String']['input']>;
+  brand_not_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  brand_starts_with?: InputMaybe<Scalars['String']['input']>;
+  brand_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  contact?: InputMaybe<ContactWhereInput>;
+  contact_is_null?: InputMaybe<Scalars['Boolean']['input']>;
+  createdAt?: InputMaybe<Scalars['String']['input']>;
+  createdAt_gt?: InputMaybe<Scalars['String']['input']>;
+  createdAt_gte?: InputMaybe<Scalars['String']['input']>;
+  createdAt_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  createdAt_lt?: InputMaybe<Scalars['String']['input']>;
+  createdAt_lte?: InputMaybe<Scalars['String']['input']>;
+  createdAt_not?: InputMaybe<Scalars['String']['input']>;
+  createdAt_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  createdBy?: InputMaybe<UserWhereInput>;
+  createdBy_is_null?: InputMaybe<Scalars['Boolean']['input']>;
+  deletedAt?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_gt?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_gte?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  deletedAt_lt?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_lte?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_not?: InputMaybe<Scalars['String']['input']>;
+  deletedAt_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  dv?: InputMaybe<Scalars['Int']['input']>;
+  dv_gt?: InputMaybe<Scalars['Int']['input']>;
+  dv_gte?: InputMaybe<Scalars['Int']['input']>;
+  dv_in?: InputMaybe<Array<InputMaybe<Scalars['Int']['input']>>>;
+  dv_lt?: InputMaybe<Scalars['Int']['input']>;
+  dv_lte?: InputMaybe<Scalars['Int']['input']>;
+  dv_not?: InputMaybe<Scalars['Int']['input']>;
+  dv_not_in?: InputMaybe<Array<InputMaybe<Scalars['Int']['input']>>>;
+  id?: InputMaybe<Scalars['ID']['input']>;
+  id_in?: InputMaybe<Array<InputMaybe<Scalars['ID']['input']>>>;
+  id_not?: InputMaybe<Scalars['ID']['input']>;
+  id_not_in?: InputMaybe<Array<InputMaybe<Scalars['ID']['input']>>>;
+  newId?: InputMaybe<Scalars['String']['input']>;
+  newId_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  newId_not?: InputMaybe<Scalars['String']['input']>;
+  newId_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  note?: InputMaybe<Scalars['String']['input']>;
+  note_contains?: InputMaybe<Scalars['String']['input']>;
+  note_contains_i?: InputMaybe<Scalars['String']['input']>;
+  note_ends_with?: InputMaybe<Scalars['String']['input']>;
+  note_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  note_i?: InputMaybe<Scalars['String']['input']>;
+  note_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  note_not?: InputMaybe<Scalars['String']['input']>;
+  note_not_contains?: InputMaybe<Scalars['String']['input']>;
+  note_not_contains_i?: InputMaybe<Scalars['String']['input']>;
+  note_not_ends_with?: InputMaybe<Scalars['String']['input']>;
+  note_not_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  note_not_i?: InputMaybe<Scalars['String']['input']>;
+  note_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  note_not_starts_with?: InputMaybe<Scalars['String']['input']>;
+  note_not_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  note_starts_with?: InputMaybe<Scalars['String']['input']>;
+  note_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  organization?: InputMaybe<OrganizationWhereInput>;
+  organization_is_null?: InputMaybe<Scalars['Boolean']['input']>;
+  plateNumber?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_contains?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_contains_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_ends_with?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  plateNumber_not?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_contains?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_contains_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_ends_with?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  plateNumber_not_starts_with?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_not_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_starts_with?: InputMaybe<Scalars['String']['input']>;
+  plateNumber_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  property?: InputMaybe<PropertyWhereInput>;
+  property_is_null?: InputMaybe<Scalars['Boolean']['input']>;
+  sender?: InputMaybe<SenderFieldInput>;
+  sender_in?: InputMaybe<Array<InputMaybe<SenderFieldInput>>>;
+  sender_not?: InputMaybe<SenderFieldInput>;
+  sender_not_in?: InputMaybe<Array<InputMaybe<SenderFieldInput>>>;
+  unitName?: InputMaybe<Scalars['String']['input']>;
+  unitName_contains?: InputMaybe<Scalars['String']['input']>;
+  unitName_contains_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_ends_with?: InputMaybe<Scalars['String']['input']>;
+  unitName_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  unitName_not?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_contains?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_contains_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_ends_with?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_ends_with_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  unitName_not_starts_with?: InputMaybe<Scalars['String']['input']>;
+  unitName_not_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  unitName_starts_with?: InputMaybe<Scalars['String']['input']>;
+  unitName_starts_with_i?: InputMaybe<Scalars['String']['input']>;
+  unitType?: InputMaybe<VehicleUnitTypeType>;
+  unitType_in?: InputMaybe<Array<InputMaybe<VehicleUnitTypeType>>>;
+  unitType_not?: InputMaybe<VehicleUnitTypeType>;
+  unitType_not_in?: InputMaybe<Array<InputMaybe<VehicleUnitTypeType>>>;
+  updatedAt?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_gt?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_gte?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  updatedAt_lt?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_lte?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_not?: InputMaybe<Scalars['String']['input']>;
+  updatedAt_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  updatedBy?: InputMaybe<UserWhereInput>;
+  updatedBy_is_null?: InputMaybe<Scalars['Boolean']['input']>;
+  v?: InputMaybe<Scalars['Int']['input']>;
+  v_gt?: InputMaybe<Scalars['Int']['input']>;
+  v_gte?: InputMaybe<Scalars['Int']['input']>;
+  v_in?: InputMaybe<Array<InputMaybe<Scalars['Int']['input']>>>;
+  v_lt?: InputMaybe<Scalars['Int']['input']>;
+  v_lte?: InputMaybe<Scalars['Int']['input']>;
+  v_not?: InputMaybe<Scalars['Int']['input']>;
+  v_not_in?: InputMaybe<Array<InputMaybe<Scalars['Int']['input']>>>;
+  validUntil?: InputMaybe<Scalars['String']['input']>;
+  validUntil_gt?: InputMaybe<Scalars['String']['input']>;
+  validUntil_gte?: InputMaybe<Scalars['String']['input']>;
+  validUntil_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+  validUntil_lt?: InputMaybe<Scalars['String']['input']>;
+  validUntil_lte?: InputMaybe<Scalars['String']['input']>;
+  validUntil_not?: InputMaybe<Scalars['String']['input']>;
+  validUntil_not_in?: InputMaybe<Array<InputMaybe<Scalars['String']['input']>>>;
+};
+
+export type VehicleWhereUniqueInput = {
+  id: Scalars['ID']['input'];
+};
+
+export type VehiclesCreateInput = {
+  data?: InputMaybe<VehicleCreateInput>;
+};
+
+export type VehiclesUpdateInput = {
+  data?: InputMaybe<VehicleUpdateInput>;
+  id: Scalars['ID']['input'];
+};
+
 export type VerifyUserEmailInput = {
   confirmEmailToken: Scalars['String']['input'];
   dv: Scalars['Int']['input'];
@@ -123284,7 +124084,8 @@ export enum WebhookSubscriptionModelType {
   TicketCommentFile = 'TicketCommentFile',
   TicketFile = 'TicketFile',
   User = 'User',
-  UserHelpRequest = 'UserHelpRequest'
+  UserHelpRequest = 'UserHelpRequest',
+  Vehicle = 'Vehicle'
 }
 
 export type WebhookSubscriptionRelateToOneInput = {

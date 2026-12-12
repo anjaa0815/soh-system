@@ -67,6 +67,7 @@ const schemas = () => [
     require('@condo/domains/settings/schema'),
     require('@condo/domains/marketplace/schema'),
     require('@condo/domains/document/schema'),
+    require('@condo/domains/parking/schema'),
     require('@condo/domains/ai/schema'),
     getWebhookModels('@app/condo/schema.graphql', WEBHOOK_EVENTS),
     require('@open-condo/files/schema'),
