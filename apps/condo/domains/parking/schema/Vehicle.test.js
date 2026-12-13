@@ -66,7 +66,7 @@ describe('Vehicle', () => {
             expect(obj.unitType).toEqual('flat')
             expect(obj.brand).toEqual('Toyota Prius')
             expect(obj.organization).toEqual({ id: organization.id })
-            expect(obj.property).toEqual({ id: property.id })
+            expect(obj.property).toEqual({ id: property.id, address: property.address })
             expect(obj.validUntil).toBeNull()
         })
 

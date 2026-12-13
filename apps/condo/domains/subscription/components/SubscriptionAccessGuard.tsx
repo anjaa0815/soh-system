@@ -45,6 +45,7 @@ const getPageTitle = (pathname: string, intl: any): string => {
         '/news': intl.formatMessage({ id: 'global.section.newsItems' }),
         '/property': intl.formatMessage({ id: 'global.section.properties' }),
         '/contact': intl.formatMessage({ id: 'global.section.contacts' }),
+        '/parking': intl.formatMessage({ id: 'global.section.parking' }),
         '/employee': intl.formatMessage({ id: 'global.section.employees' }),
         '/marketplace': intl.formatMessage({ id: 'global.section.marketplace' }),
         '/billing': intl.formatMessage({ id: 'global.section.accrualsAndPayments' }),
