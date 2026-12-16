@@ -1,4 +1,5 @@
-const { GQLErrorCode: { BAD_USER_INPUT } } = require('@open-condo/keystone/errors')
+// NOTE: this file is used on the client side too, so it must not require server modules
+const BAD_USER_INPUT = 'BAD_USER_INPUT'
 
 /**
  * How many active (not deleted) vehicles one unit (apartment) can have registered.

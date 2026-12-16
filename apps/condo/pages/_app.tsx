@@ -298,6 +298,13 @@ const MenuItems: React.FC = () => {
                     label: 'global.section.contacts',
                     access: isManagingCompany && hasAccessToContacts,
                 },
+                {
+                    id: 'menu-item-parking',
+                    path: 'parking',
+                    icon: AllIcons['Car'],
+                    label: 'global.section.parking',
+                    access: isManagingCompany && hasAccessToContacts,
+                },
             ].filter(checkItemAccess),
         },
         {

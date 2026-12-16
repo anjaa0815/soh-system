@@ -8,7 +8,7 @@ const { generateGqlQueries } = require('@open-condo/codegen/generate.gql')
 
 const COMMON_FIELDS = 'id dv sender { dv fingerprint } v deletedAt newId createdBy { id name } updatedBy { id name } createdAt updatedAt'
 
-const VEHICLE_FIELDS = `{ organization { id } property { id } unitName unitType contact { id name phone } plateNumber brand note validUntil ${COMMON_FIELDS} }`
+const VEHICLE_FIELDS = `{ organization { id } property { id address } unitName unitType contact { id name phone } plateNumber brand note validUntil ${COMMON_FIELDS} }`
 const Vehicle = generateGqlQueries('Vehicle', VEHICLE_FIELDS)
 
 /* AUTOGENERATE MARKER <CONST> */
