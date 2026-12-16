@@ -9,3 +9,7 @@
 {$WWW_ADDRESS} {
 	redir https://{$SITE_ADDRESS}{uri} permanent
 }
+
+# Extra sites on the same server (e.g. Hutuch Cloud), one file per site: sites/<name>.caddy
+# The folder is not tracked by git, so pulling updates never overwrites them.
+import /etc/caddy/sites/*.caddy
