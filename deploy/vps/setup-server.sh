@@ -1,12 +1,12 @@
 #!/usr/bin/env bash
 # One-shot setup of a fresh Ubuntu 24.04 VPS (>= 4GB RAM, x86_64), run as root:
-#   curl -fsSL https://raw.githubusercontent.com/anjaa0815/soh-system/feature/mn-locale-base/deploy/vps/setup-server.sh | bash -s -- <public-ip-or-domain>
+#   curl -fsSL https://raw.githubusercontent.com/anjaa0815/soh-system/main/deploy/vps/setup-server.sh | bash -s -- <public-ip-or-domain>
 # Safe to re-run: existing swap, docker, checkout and .env are kept.
 set -euo pipefail
 
 HOST="${1:?usage: setup-server.sh <public-ip-or-domain>}"
 REPO=https://github.com/anjaa0815/soh-system.git
-BRANCH=feature/mn-locale-base
+BRANCH="${BRANCH:-main}"
 DIR=/opt/soh-system
 
 if ! swapon --show | grep -q .; then
